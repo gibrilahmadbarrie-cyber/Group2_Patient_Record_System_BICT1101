@@ -1,0 +1,11 @@
+BEFORE SUBMISSION
+1. Install Python, PostgreSQL and project dependencies.
+2. Create patient_record_db and configure database.py credentials.
+3. Run python main.py and execute every CRUD operation.
+4. Complete the testing table in the report with actual results.
+5. Capture real screenshots and replace all screenshot placeholders.
+6. Add group members' names and group number to the report cover.
+7. Review the DPG and licensing statements with the lecturer.
+8. Add the lecturer as a GitHub collaborator.
+9. Push the report, complete source folder, README, requirements and SQL schema to GitHub.
+10. Print the final report using Tahoma 10, line spacing 1.15 and justified alignment.
